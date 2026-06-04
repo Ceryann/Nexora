@@ -82,20 +82,20 @@ Berikut adalah beberapa cuplikan antarmuka dan *gameplay* dari Nexora:
 
 | Menu Utama | Menu Load Game |
 | :---: | :---: |
-| ![Menu Utama](menuutama.png) | ![Menu Load](menuload.png) |
+| ![Menu Utama](assets/Screenshot/menuutama.png) | ![Menu Load](assets/Screenshot/menuload.png) |
 
 | Menu Option | Game Over |
 | :---: | :---: |
-| ![Menu Option](menuoption.png) | ![Game Over](gameover.png) |
+| ![Menu Option](assets/Screenshot/menuoption.png) | ![Game Over](assets/Screenshot/gameover.png) |
 
 ### 🎮 Cuplikan Gameplay
 
 | Stage 1 | Stage 2 |
 | :---: | :---: |
-| ![Stage 1](stage1.png) | ![Stage 2](stage2.png) |
+| ![Stage 1](assets/Screenshot/stage1.png) | ![Stage 2](assets/Screenshot/stage2.png) |
 
 **Pertempuran Boss (Boss Battle):**
-![Gameplay Boss](gameplaybos.png)
+![Gameplay Boss](assets/Screenshot/gameplaybos.png)
 
 ## 🧠 Implementasi Konsep Object-Oriented Programming (OOP)
 
