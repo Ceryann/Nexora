@@ -76,6 +76,27 @@ Jika Anda belum pernah menjalankan program Python sebelumnya, ikuti langkah-lang
      python main.py
      ```
 
+## 📸 Galeri Tangkapan Layar (Screenshots)
+
+Berikut adalah beberapa cuplikan antarmuka dan *gameplay* dari Nexora:
+
+| Menu Utama | Menu Load Game |
+| :---: | :---: |
+| ![Menu Utama](menuutama.png) | ![Menu Load](menuload.png) |
+
+| Menu Option | Game Over |
+| :---: | :---: |
+| ![Menu Option](menuoption.png) | ![Game Over](gameover.png) |
+
+### 🎮 Cuplikan Gameplay
+
+| Stage 1 | Stage 2 |
+| :---: | :---: |
+| ![Stage 1](stage1.png) | ![Stage 2](stage2.png) |
+
+**Pertempuran Boss (Boss Battle):**
+![Gameplay Boss](gameplaybos.png)
+
 ## 🧠 Implementasi Konsep Object-Oriented Programming (OOP)
 
 Game **Nexora** dikembangkan menggunakan pendekatan **Object-Oriented Programming (OOP)** untuk menciptakan struktur kode yang lebih terorganisir, modular, dan mudah dikembangkan. Dengan menerapkan konsep OOP, setiap komponen dalam game dapat dipisahkan berdasarkan tanggung jawabnya masing-masing sehingga mempermudah pengelolaan kode, pengembangan fitur baru, serta proses debugging. Dalam proyek ini, implementasi OOP diterapkan melalui konsep **Class dan Object**, serta empat pilar utama yaitu **Inheritance**, **Encapsulation**, **Polymorphism**, dan **Abstraction**.
