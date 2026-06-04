@@ -2,6 +2,12 @@
 
 Nexora adalah sebuah proyek game 2D sederhana yang dibangun menggunakan bahasa pemrograman **Python** dan library **Pygame**. Proyek ini dirancang khusus untuk mengimplementasikan prinsip-prinsip **Pemrograman Berorientasi Objek (OOP)** secara mendalam dalam skenario pengembangan perangkat lunak nyata.
 
+## 👥 Anggota Kelompok
+- M. Ghazwan Caesaryan (25051204097) a.s Game Designer
+- Ahmad Zhaura Akbar (25051204237) a.s Game Designer
+- Izad Emil Laahut (25051204147) a.s Game Assets
+- M. Ersandi (25051204210) a.s Game Audio
+
 ## 🚀 Fitur Utama
 
 - **Implementasi OOP Komprehensif:** Menggunakan konsep Class, Inheritance (Pewarisan), Abstraction (Abstraksi), Polymorphism (Polimorfisme), dan Encapsulation (Enkapsulasi).
@@ -13,7 +19,7 @@ Nexora adalah sebuah proyek game 2D sederhana yang dibangun menggunakan bahasa p
 - **Sistem Penyimpanan:** Fitur Save dan Load game menggunakan format JSON (mendukung hingga 5 slot penyimpanan).
 - **Antarmuka Pengguna (UI):** Dialog cerita (Story box), kredit akhir, dan elemen HUD yang interaktif.
 
-## 🏗️ Arsitektur Kode
+## 👨‍💻 Arsitektur Kode
 
 Proyek ini dibagi menjadi beberapa modul untuk menjaga struktur kode tetap rapi dan modular:
 
@@ -118,14 +124,10 @@ Dalam proyek ini, abstraction diterapkan menggunakan **Abstract Class** melalui 
 
 Selain itu, metode `update()` dideklarasikan sebagai metode abstrak sehingga setiap subclass diwajibkan mengimplementasikan perilaku masing-masing. Pendekatan ini memastikan seluruh entitas memiliki struktur yang konsisten namun tetap fleksibel dalam implementasinya.
 
-### 🚀 Kesimpulan Implementasi OOP
+### 🔑 Kesimpulan Implementasi OOP
 
 Penerapan konsep **Object-Oriented Programming (OOP)** pada game **Nexora** berhasil menciptakan sistem yang lebih modular, terstruktur, dan mudah dikembangkan. Penggunaan **Class dan Object**, serta penerapan **Inheritance**, **Encapsulation**, **Polymorphism**, dan **Abstraction**, memungkinkan pengembangan fitur game dilakukan secara lebih efisien.
 
 Melalui pendekatan ini, berbagai sistem kompleks seperti mekanisme musuh, sistem senjata, save/load game, collision detection, hingga state management dapat diimplementasikan dengan lebih rapi, terorganisir, dan minim redundansi kode.
 
-## 👥 Anggota Kelompok
-- M. Ghazwan Caesaryan (25051204097) a.s Game Designer
-- Ahmad Zhaura Akbar (25051204237) a.s Game Designer
-- Izad Emil Laahut (25051204147) a.s Game Assets
-- M. Ersandi (25051204210) a.s Game Audio
+
